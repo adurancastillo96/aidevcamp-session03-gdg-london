@@ -27,3 +27,7 @@ env/
 # OS
 .DS_Store
 Thumbs.db
+
+# ADK
+**/.adk/
+*.db
